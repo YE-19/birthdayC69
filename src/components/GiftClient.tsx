@@ -680,7 +680,7 @@ export default function GiftClient({ data }: Props) {
             <div className="music-player-card">
               <div className="player-cover">
                 <img
-                  src="/images/pic5.jpg"
+                  src="/images/pic6.jpg"
                   alt="Our Song Cover"
                   style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                 />
